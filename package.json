@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "esbuild": "^0.21.2",
+    "esbuild-svelte": "^0.8.0",
+    "node-api-headers": "^1.1.0",
+    "sass": "1.77",
+    "svelte-preprocess-sass": "^2.0.1"
+  },
+  "dependencies": {
+    "lodash": "^4.17.21",
+    "svelte": "^4.2.16"
+  }
+}
